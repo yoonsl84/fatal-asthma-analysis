@@ -1,0 +1,12 @@
+# raw donor-level data (privacy-restricted, not for public repo)
+*.xlsx
+~$*
+
+# Prism project files (not part of this analysis code)
+*.prism
+
+# unrelated local folders
+IgG4 ELISA/
+Plasma_Ig/
+archive/
+exported prism graph/
